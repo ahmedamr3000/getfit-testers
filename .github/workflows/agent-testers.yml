@@ -43,7 +43,7 @@ on:
         default: ""
       build_args:
         description: "Extra arguments for the automatic build, both platforms: --dart-define=API_URL=https://... for Flutter, Gradle and xcodebuild arguments for the others. Public on a public repo: put keys in the BUILD_ARGS secret"
-        default: "--android-skip-build-dependency-validation"
+        default: ""
       source_repo:
         description: owner/name of the app repo (empty = this repo)
         default: "ahmedamr3000/Get-Fit_flutter"
